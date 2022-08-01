@@ -1,5 +1,5 @@
 # Writing Commands
-Commands for Flash are written in Lua. However, we're talking about bare Lua, no standard libraries available.
+Commands for Flash are written in Lua. They are placed in `{executable path}/exts/{command name}.lua`. However, we're talking about bare Lua, no standard libraries available.
 
 On your disposal, you have four globals:
 `getArgs` : A function that returns a table containing all the args
